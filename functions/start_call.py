@@ -1,5 +1,9 @@
+# start a call
+
 import requests, json, os
 from dotenv import load_dotenv
+
+
 
 load_dotenv()
 CG_API_KEY = os.getenv("CG_API_KEY")
@@ -17,7 +21,7 @@ def start_call():
             "first_call": "employee",
             "show_virtual_phone_number": False,
             "virtual_phone_number": "97128160528",
-            #"direction": "in",
+            "direction": "out",
             "contact": "971509267545",
             "employee": {
                 "id": 814380
